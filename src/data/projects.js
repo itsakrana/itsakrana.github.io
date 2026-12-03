@@ -97,7 +97,7 @@ export const projects = [
   {
     slug: 'secure-cicd-devsecops',
     title: 'Enterprise-Grade DevSecOps CI/CD Pipeline',
-    subtitle: '**Automating Secure CI/CD, Vulnerability Scanning & Continuous Deployment**',
+    subtitle: 'Automating Secure CI/CD, Vulnerability Scanning & Continuous Deployment',
     confidential: false,
     badge: null,
     shortDescription:
