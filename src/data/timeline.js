@@ -15,19 +15,19 @@ export const journey = [
     description: 'Automated build, test, and deployment workflows with Jenkins and GitHub Actions.',
   },
   {
-    id: 'terraform',
-    title: 'Terraform',
-    description: 'Moved from manual infrastructure changes to reusable, version-controlled Infrastructure as Code.',
-  },
-  {
     id: 'cloud',
     title: 'Cloud (AWS & Azure)',
-    description: 'Applied that foundation to real cloud infrastructure — provisioning, migration, and deployment.',
+    description: 'Applied that foundation to real cloud infrastructure — provisioning, migration, and deployment..',
   },
   {
     id: 'kubernetes',
     title: 'Kubernetes',
     description: 'Deployed and managed containerized applications on Kubernetes with Helm and ArgoCD.',
+  },
+  {
+    id: 'terraform',
+    title: 'Terraform',
+    description: 'Moved from manual infrastructure changes to reusable, version-controlled Infrastructure as Code.',
   },
   {
     id: 'ai-assisted',
