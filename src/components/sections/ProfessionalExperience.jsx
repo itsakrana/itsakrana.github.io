@@ -35,7 +35,7 @@ export function ProfessionalExperience() {
                 <div className="mt-6 flex flex-col gap-3 text-sm text-text-dim">
                   <span className="flex items-center gap-2">
                     <CalendarDays size={16} className="text-brand" aria-hidden="true" />
-                    Intern role: Aug - Nov, 2026
+                    Intern role: May - Nov, 2026
                   </span>
                   <span className="flex items-center gap-2">
                     <MapPin size={16} className="text-brand" aria-hidden="true" />
